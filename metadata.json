@@ -1,0 +1,7 @@
+{
+  "name": "Aira AI Command Center",
+  "description": "A premium, high-performance dashboard for managing your 24/7 personal AI assistant across WhatsApp, Email, and Calendar.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
